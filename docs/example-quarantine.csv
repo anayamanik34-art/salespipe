@@ -1,0 +1,21 @@
+source_row,order_id,order_date,store,sku,product_name,quantity,unit_price,reject_reason,file_name
+5,20261102-0003,2026-11-02,Melbourne CBD,SKU-1002,Bamboo Cutting Board,0,29.50,quantity must be a positive whole number,sales_2026-11-02.csv
+7,20261102-0005,31/12/2026,Online,SKU-2001,Cotton Throw Blanket,4,59.00,invalid order_date (expected YYYY-MM-DD),sales_2026-11-02.csv
+9,20261102-0005,2026-11-04,Online,SKU-9999,Ceramic Coffee Mug,1,14.95,sku not in product catalogue,sales_2026-11-02.csv
+104,20261102-0006,2026-11-08,Melbourne CBD,SKU-3001,A5 Dot Grid Notebook,1,9.99,duplicate order_id + sku line,sales_2026-11-02.csv
+105,,,,,,,,blank row,sales_2026-11-02.csv
+5,20261109-0003,2026-11-15,Craigieburn,SKU-2002,Scented Soy Candle,0,18.75,quantity must be a positive whole number,sales_2026-11-09.csv
+7,20261109-0003,31/12/2026,Craigieburn,SKU-3001,A5 Dot Grid Notebook,3,9.99,invalid order_date (expected YYYY-MM-DD),sales_2026-11-09.csv
+9,20261109-0004,2026-11-10,Melbourne CBD,SKU-9999,Cotton Throw Blanket,1,59.00,sku not in product catalogue,sales_2026-11-09.csv
+130,20261109-0005,2026-11-13,Craigieburn,SKU-1002,Bamboo Cutting Board,2,29.50,duplicate order_id + sku line,sales_2026-11-09.csv
+131,,,,,,,,blank row,sales_2026-11-09.csv
+5,20261116-0003,2026-11-19,Online,SKU-3001,A5 Dot Grid Notebook,0,9.99,quantity must be a positive whole number,sales_2026-11-16.csv
+7,20261116-0005,31/12/2026,Craigieburn,SKU-3001,A5 Dot Grid Notebook,2,9.99,invalid order_date (expected YYYY-MM-DD),sales_2026-11-16.csv
+9,20261116-0006,2026-11-20,Melbourne CBD,SKU-9999,Bamboo Cutting Board,4,29.50,sku not in product catalogue,sales_2026-11-16.csv
+127,20261116-0006,2026-11-20,Melbourne CBD,SKU-1001,Ceramic Coffee Mug,1,14.95,duplicate order_id + sku line,sales_2026-11-16.csv
+128,,,,,,,,blank row,sales_2026-11-16.csv
+5,20261123-0002,2026-11-28,Craigieburn,SKU-1001,Ceramic Coffee Mug,0,14.95,quantity must be a positive whole number,sales_2026-11-23.csv
+7,20261123-0003,31/12/2026,Craigieburn,SKU-1001,Ceramic Coffee Mug,4,14.95,invalid order_date (expected YYYY-MM-DD),sales_2026-11-23.csv
+9,20261123-0004,2026-11-28,Online,SKU-9999,Ceramic Coffee Mug,2,14.95,sku not in product catalogue,sales_2026-11-23.csv
+119,20261123-0005,2026-11-29,Online,SKU-2001,Cotton Throw Blanket,2,59.00,duplicate order_id + sku line,sales_2026-11-23.csv
+120,,,,,,,,blank row,sales_2026-11-23.csv
