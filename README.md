@@ -36,6 +36,10 @@ salespipe run --expect-week 2026-11-30       # exit 3: that week's file has not 
 
 See a full generated report in [`docs/example-report.md`](docs/example-report.md) and the matching quarantine file in [`docs/example-quarantine.csv`](docs/example-quarantine.csv).
 
+## Architecture
+
+See [the architecture and data-flow notes](docs/architecture.md) for the validation, quarantine, transactional loading, reconciliation, and report stages.
+
 ## How it works
 
 ```text
