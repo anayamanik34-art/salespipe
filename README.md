@@ -78,3 +78,11 @@ This is a portfolio project, sized for one store group's weekly exports on a sin
 ## License
 
 MIT. See [`LICENSE`](LICENSE).
+
+## Screenshots and examples
+
+SalesPipe is a CLI/data pipeline, so it has no graphical dashboard screenshot. Review the [example weekly report](docs/example-report.md) and [quarantine output](docs/example-quarantine.csv) to see the pipeline's reviewable outputs.
+
+## Business value
+
+Validation, quarantine, idempotent loading, and reconciliation help prevent late or malformed exports from silently producing incomplete or duplicated weekly KPIs.
