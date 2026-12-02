@@ -86,3 +86,7 @@ SalesPipe is a CLI/data pipeline, so it has no graphical dashboard screenshot. R
 ## Business value
 
 Validation, quarantine, idempotent loading, and reconciliation help prevent late or malformed exports from silently producing incomplete or duplicated weekly KPIs.
+
+## Tech stack
+
+Python 3.11+ · pandas · DuckDB · SQL · pytest · Ruff.
