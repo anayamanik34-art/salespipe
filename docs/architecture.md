@@ -2,6 +2,22 @@
 
 ## Data flow
 
+```mermaid
+flowchart LR
+    A[Weekly CSV exports] --> B[Discover expected weeks]
+    C[Product catalogue] --> D[Validate each source row]
+    B --> D
+    D -->|valid| E[Transactional DuckDB load]
+    D -->|invalid| F[Quarantine with source row and reason]
+    E --> G[SQL KPI calculations]
+    F --> H[Row and value reconciliation]
+    G --> H
+    H -->|all checks pass| I[Markdown report]
+    H -->|missing input or mismatch| J[Fail run; no report]
+```
+
+## Data flow
+
     weekly POS CSVs + product catalogue
                   |
                   v
